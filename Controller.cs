@@ -31,9 +31,8 @@ namespace Ovn2_FlowControl
             switch (input)
             {
                 case "0":
-                    return false;
                     Console.WriteLine("Programmet avslutas.");
-                    break;
+                    return false;
 
                 case "1":
                     Actions.UngdomEllerPensionar();
