@@ -17,12 +17,12 @@ namespace Ovn2_FlowControl
 
         }
 
-        private void MakeChoice(string? input)
+        private bool MakeChoice(string? input)      //MakeChoice returns a boolean whether it should continue looping or not.
         {
             switch (input)
             {
                 case "0":
-                    running = false;
+                    return false;
                     Console.WriteLine("Programmet avslutas.");
                     break;
 
@@ -46,6 +46,8 @@ namespace Ovn2_FlowControl
                     Console.WriteLine("Felaktig input, välj 0-4.");
                     break;
             }
+
+            return true;
         }
 
         private void WriteMenu()
