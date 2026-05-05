@@ -11,7 +11,7 @@ namespace FlowControl
 
             while (running)
             {
-                //Console.WriteLine("Välkommen till huvudmenyn.");
+                /*Console.WriteLine("Välkommen till huvudmenyn.");
                 //Console.WriteLine("Skriv en siffra för att välja funktion.");
                 //Console.WriteLine("0 = Avsluta");
                 //Console.WriteLine("1 = Ungdom eller pensionär");
@@ -48,13 +48,13 @@ namespace FlowControl
                 //    default:
                 //        Console.WriteLine("Felaktig input, välj 0-4.");
                 //        break;
-                //}
+                //}*/
 
                 Console.WriteLine();
             }
         }
 
-        //static void UngdomEllerPensionar()
+        /*static void UngdomEllerPensionar()
         //{
         //    Console.Write("Ange ålder: ");
         //    string? input = Console.ReadLine();
@@ -158,7 +158,7 @@ namespace FlowControl
         //    }
 
         //    Console.WriteLine($"Det tredje ordet är: {ord[2]}");
-        //}
+        //}*/
     }
 }
 

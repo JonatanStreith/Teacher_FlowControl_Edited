@@ -6,7 +6,7 @@ namespace Ovn2_FlowControl
 {
     public static class Actions
     {
-        static void UngdomEllerPensionar()
+        internal static void UngdomEllerPensionar()
         {
             Console.Write("Ange ålder: ");
             string? input = Console.ReadLine();
@@ -31,7 +31,7 @@ namespace Ovn2_FlowControl
             }
         }
 
-        static void PrisForSallskap()
+        internal static void PrisForSallskap()
         {
             Console.Write("Hur många personer är ni? ");
             string? antalInput = Console.ReadLine();
@@ -77,7 +77,7 @@ namespace Ovn2_FlowControl
             Console.WriteLine($"Totalkostnad: {total} kr");
         }
 
-        static void UpprepaTioGanger()
+        internal static void UpprepaTioGanger()
         {
             Console.Write("Skriv en text: ");
             string? text = Console.ReadLine();
@@ -90,7 +90,7 @@ namespace Ovn2_FlowControl
             Console.WriteLine();
         }
 
-        static void DetTredjeOrdet()
+        internal static void DetTredjeOrdet()
         {
             Console.Write("Skriv en mening med minst 3 ord: ");
             string? mening = Console.ReadLine();

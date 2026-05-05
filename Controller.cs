@@ -27,19 +27,19 @@ namespace Ovn2_FlowControl
                     break;
 
                 case "1":
-                    UngdomEllerPensionar();
+                    Actions.UngdomEllerPensionar();
                     break;
 
                 case "2":
-                    PrisForSallskap();
+                    Actions.PrisForSallskap();
                     break;
 
                 case "3":
-                    UpprepaTioGanger();
+                    Actions.UpprepaTioGanger();
                     break;
 
                 case "4":
-                    DetTredjeOrdet();
+                    Actions.DetTredjeOrdet();
                     break;
 
                 default:
