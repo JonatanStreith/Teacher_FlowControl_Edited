@@ -9,11 +9,20 @@ namespace Ovn2_FlowControl
 
         public Controller()
         {
+
+            bool running;
+
+            do
+            {
                 WriteMenu();
 
-        string? input = Console.ReadLine();
+                string? input = Console.ReadLine();
 
-        MakeChoice(input);
+                running = MakeChoice(input);
+
+            }
+            while (running);
+
 
         }
 
